@@ -1,4 +1,4 @@
-# Glossario
+# Glossario 5a [ Danny Marella ]
 
 **DevgOps** = unione di developmnent e operations
 - **Git** = sistema di controllo delle versioni distribuito
